@@ -1,9 +1,8 @@
-.uselection2026 {
-  
-    h2, h3:not(:is([data-injectable] *)) {
-      text-align: center;
-    }
-  
+.odysseyStyleTweaks2026 {
+  h2,
+  h3:not(:is([data-injectable] *)) {
+    text-align: center;
+  }
 
   :global(.Header.u-full) {
     text-align: center;
@@ -28,8 +27,8 @@
     text-align: center;
   }
 
+  [data-component="Decoy"][data-key="balancedtext"] p{
+    text-wrap: balance;
+    text-align: center;
+  }
 }
-
-
-
-
