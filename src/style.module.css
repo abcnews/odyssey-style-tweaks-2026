@@ -23,12 +23,17 @@
     display: none;
   }
 
-  p:has(a[href="#full"]) {
-    text-align: center;
-  }
-
   [data-component="Decoy"][data-key="balancedtext"] p{
     text-wrap: balance;
     text-align: center;
+    a{
+      color: var(--od-colour-theme-text-link);
+      border-color:transparent  ;
+    }
+    a:hover,
+    a:focus,
+    a:active{
+      border-color:var(--od-colour-theme-text-link);
+    }
   }
 }
