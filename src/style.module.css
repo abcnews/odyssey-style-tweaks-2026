@@ -23,17 +23,30 @@
     display: none;
   }
 
-  [data-component="Decoy"][data-key="balancedtext"] p{
+  [data-component="Decoy"][data-key="balancedtext"] p {
     text-wrap: balance;
     text-align: center;
-    a{
+    a {
       color: var(--od-colour-theme-text-link);
-      border-color:transparent  ;
+      border-color: transparent;
     }
     a:hover,
     a:focus,
-    a:active{
-      border-color:var(--od-colour-theme-text-link);
+    a:active {
+      border-color: var(--od-colour-theme-text-link);
     }
+  }
+
+  /* hide bylines and updated doot */
+  .Header-byline
+    ul[class*="CardTagList_tags"]
+    > li:not(
+      :has(a[data-component="InfoSourceTag"], a[data-component="SubjectTag"])
+    ) {
+    display: none !important;
+  }
+
+  .Header-meta {
+    display: none !important;
   }
 }
